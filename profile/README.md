@@ -19,4 +19,4 @@ We design, build, and operate reliable infrastructure solutions—combining deep
 - **Main Website:** [legendservices.nl](https://legendservices.nl)
 - **Web Hosting & Domains:** [legendhosting.nl](https://legendhosting.nl)
 - **Touch Portal:** [touch-portal.com](https://www.touch-portal.com)
-- **General Inquiries:** `info@legendservices.nl`
+- **General Inquiries:** `t.gultekin@legendservices.nl`
