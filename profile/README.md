@@ -1,6 +1,6 @@
 ## Welcome to Legend Services
 
-**Legend Services** is a Netherlands-based technology, infrastructure, and software company founded by **Ty Gultekin** (Co-Founder of [Touch Portal](https://www.touch-portal.com) and Microsoft MVP).
+**Legend Services** is a Netherlands-based technology, infrastructure, and software company founded by **Ty Gultekin** (Co-Founder of [Touch Portal](https://www.touch-portal.com)).
 
 We design, build, and operate reliable infrastructure solutions—combining deep enterprise engineering with clean, accessible user experiences.
 
