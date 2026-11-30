@@ -8,7 +8,7 @@ We design, build, and operate reliable infrastructure solutions—combining deep
 
 ### Our Ventures & Open-Source Projects
 
-- **SolarDeck & SolarOS** — Open-source, visual server, hypervisor, ZFS storage, software-defined networking, and local AI management platform for Proxmox VE and Ubuntu.
+- **[SolarDeck & SolarOS](https://github.com/Legend-Services/SolarOS)** — Open-source, visual server, hypervisor, ZFS storage, software-defined networking, and local AI management platform for Proxmox VE and Ubuntu.
 - **[Legend Hosting](https://legendhosting.nl)** — High-speed enterprise NVMe web hosting, automated SSL, DirectAdmin control panels, and domain registration built for speed and reliability.
 - **Legend Studios / Legend Photography & Property Shots** — Commercial photography, architectural & real estate media, and digital content production.
 
